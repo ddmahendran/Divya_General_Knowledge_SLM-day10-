@@ -68,7 +68,11 @@ ollama run divya-gk
 ## Model Size
 - FP16 GGUF: 948.1 MB
 - Q4_K_M GGUF: 379.38 MB
-
+[Download Divya General Knowledge SLM](https://drive.google.com/file/d/1BCCJrMgsRVKqyIrVY0HcOJDdJi7WK-cA/view?usp=drivesdk)
+## Model Format
+- Format: GGUF
+- Quantization: Q4_K_M
+- Runtime: Ollama
 ## Evaluation
 The model was evaluated using 8 held-out test questions. It produced mostly correct answers, with one partially correct answer. Further dataset expansion and evaluation are needed to improve reliability.
 
@@ -76,4 +80,4 @@ The model was evaluated using 8 held-out test questions. It produced mostly corr
 Successfully fine-tuned, converted, quantized, and deployed a small language model locally using Ollama.
 
 ## Author
-Divya Mahendran
+Divyadharshini Mahendran
