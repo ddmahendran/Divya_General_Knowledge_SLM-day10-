@@ -5,15 +5,7 @@ Divya's General Knowledge Assistant is a Small Language Model (SLM) fine-tuned t
 
 The project uses a pretrained Qwen2.5-0.5B-Instruct model and LoRA fine-tuning to customize its responses.
 
-## Technologies Used
-- Python
-- Google Colab
-- Hugging Face Transformers
-- PEFT (LoRA)
-- PyTorch
-- llama.cpp
-- Ollama
-- GGUF Quantization
+
 
 ## Model Details
 - Base Model: Qwen/Qwen2.5-0.5B-Instruct
@@ -78,6 +70,61 @@ The model was evaluated using 8 held-out test questions. It produced mostly corr
 
 ## Project Outcome
 Successfully fine-tuned, converted, quantized, and deployed a small language model locally using Ollama.
+## Running the Chatbot Interface
+
+This project includes a browser-based chatbot interface developed using Gradio and Ollama.
+
+### Requirements
+- Python 3.12
+- Ollama
+- Gradio
+- Requests
+
+### Installation
+
+Install the required Python libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the Application
+
+1. Download the Q4_K_M GGUF model using the Google Drive link provided above.
+2. Place the model file inside the project folder.
+3. Make sure Ollama is installed.
+4. Create the Ollama model using the provided Modelfile:
+
+```bash
+ollama create divya-gk -f Modelfile
+```
+
+5. Start the chatbot:
+
+```bash
+python app.py
+```
+
+6. Open your browser and visit:
+
+http://127.0.0.1:7860
+
+### Features
+- Browser-based chatbot interface.
+- General knowledge question answering.
+- Conversation history.
+- Example questions.
+- Clear conversation option.
+- Powered by a fine-tuned Qwen model.
+
+### Technologies Used
+- Python
+- Google Colab
+- Hugging Face Transformers
+- PEFT (LoRA)
+- Ollama
+- GGUF
+- Gradio
 
 ## Author
 Divyadharshini Mahendran
